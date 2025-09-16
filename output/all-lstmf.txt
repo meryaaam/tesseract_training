@@ -1,0 +1,15 @@
+input/00010.lstmf
+input/00011.lstmf
+input/00012.lstmf
+input/00013.lstmf
+input/00014.lstmf
+input/00015.lstmf
+input/0001.lstmf
+input/0002.lstmf
+input/0003.lstmf
+input/0004.lstmf
+input/0005.lstmf
+input/0006.lstmf
+input/0007.lstmf
+input/0008.lstmf
+input/0009.lstmf
